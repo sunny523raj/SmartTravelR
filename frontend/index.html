@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Voyago Travel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+  <header class="navbar">
+    <div class="logo" onclick="scrollTopPage()">Voyago</div>
+
+    <nav>
+      <a href="#" class="active">Homepage</a>
+      <a href="#">Vacation</a>
+      <a href="#">Hotels</a>
+      <a href="#">All in One</a>
+      <a href="#">Car Rental</a>
+    </nav>
+
+   <div class="nav-actions">
+
+    <div class="weather-widget">
+
+        <span class="weather-icon">☀</span>
+
+        <div class="weather-info">
+
+            <span id="temp">--°C</span>
+
+            <small id="weatherText">
+                Loading...
+            </small>
+
+        </div>
+
+    </div>
+
+    <div id="userDashboard">
+
+        Welcome User 👋
+
+    </div>
+
+    <button
+    class="register-btn"
+    onclick="logoutUser()">
+
+        Logout
+
+    </button>
+
+</div>
+  </header>
+
+  <section class="hero">
+
+    <div class="text-area">
+      <h1>Start Your Journey to Your Dream Destination Here.</h1>
+      <p>
+        Discover stunning locations, plan with ease and create memories that last forever.
+        Your perfect getaway starts right here.
+      </p>
+
+      <div class="filters">
+        <button class="filter active" onclick="setFilter(this)">Hotels</button>
+        <button class="filter" onclick="setFilter(this)">Car Rent</button>
+        <button class="filter" onclick="setFilter(this)">Events</button>
+      </div>
+    </div>
+    <section class="ai-planner">
+
+<h2>
+
+AI Travel Planner
+
+</h2>
+
+<input
+id="destination"
+placeholder="Destination">
+
+<input
+id="budget"
+placeholder="Budget">
+
+<input
+id="days"
+placeholder="Number of Days">
+
+<select id="interest">
+
+<option>Nature</option>
+
+<option>Food</option>
+
+<option>Religious Places</option>
+
+<option>Adventure</option>
+
+<option>Shopping</option>
+
+</select>
+
+<button
+onclick="generateItinerary()">
+
+<section class="saved-trips">
+
+Generate Itinerary
+
+</button>
+
+<div id="result">
+
+</div>
+
+</section>
+
+<div id="result"></div>
+<section class="saved-trips">
+  <button onclick="generateItinerary()">
+Generate Itinerary
+</button>
+
+<button onclick="exportPDF()">
+📄 Export PDF
+</button>
+
+    <h2>
+
+        📌 My Saved Trips
+
+    </h2>
+
+    <div id="savedTrips">
+
+    </div>
+
+</section>
+<section class="favorite-trips">
+
+<h2>
+
+⭐ My Favorite Trips
+
+</h2>
+
+<div id="favoriteTrips">
+
+</div>
+
+</section>
+
+<button
+id="saveBtn"
+onclick="saveTrip()">
+
+Save Trip
+
+</button>
+
+    <div class="hotel-area">
+
+      <div class="section-head">
+        <span>Best hotels in <b>Kyoto, Japan</b></span>
+      </div>
+
+      <div class="hotel-slider">
+        <button class="slide-btn" onclick="slideLeft()">❮</button>
+
+        <div class="cards" id="cardContainer">
+
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb">
+            <div class="rating">★ 4.7</div>
+            <button class="fav" onclick="likeHotel(this)">♡</button>
+            <h3>Sakura Haven Kyoto</h3>
+            <p>$180 / night</p>
+          </div>
+
+          <div class="card">
+            <img src=https://media.istockphoto.com/id/1448186618/photo/moscow-cityscape-in-the-autumn-night.jpg?s=2048x2048&w=is&k=20&c=8zzsLNqN_V1ekDTetIAtI8jKZpWMaAHvoxp3tHLIVfU=>
+            <div class="rating">★ 4.9</div>
+            <button class="fav" onclick="likeHotel(this)">♡</button>
+            <h3>Riverlight Ryokan</h3>
+            <p>$66 / night</p>
+          </div>
+
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1505843513577-22bb7d21e455">
+            <div class="rating">★ 4.8</div>
+            <button class="fav" onclick="likeHotel(this)">♡</button>
+            <h3>Hilltop Onsen</h3>
+            <p>$205 / night</p>
+          </div>
+
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945">
+            <div class="rating">★ 4.6</div>
+            <button class="fav" onclick="likeHotel(this)">♡</button>
+            <h3>Lantern House</h3>
+            <p>$120 / night</p>
+          </div>
+
+        </div>
+
+        <button class="slide-btn" onclick="slideRight()">❯</button>
+      </div>
+
+      <div class="partners">
+        <span>Booking</span>
+        <span>Airbnb</span>
+        <span>Expedia</span>
+        <span>TripAdvisor</span>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<div id="registerModal" class="modal">
+
+    <div class="modal-content">
+
+        <h2>Create Account</h2>
+
+        <input
+        type="text"
+        id="username"
+        placeholder="Enter Name">
+
+        <input
+        type="email"
+        id="email"
+        placeholder="Enter Email">
+
+        <input
+        type="password"
+        id="password"
+        placeholder="Password">
+
+        <button
+        onclick="registerUser()">
+
+            Register
+
+        </button>
+
+    </div>
+
+</div>
+<script src="script.js"></script>\
+</div>
+</body>
+</html>
+
+
+

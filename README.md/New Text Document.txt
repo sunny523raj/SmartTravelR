@@ -1,0 +1,26 @@
+# Smart Tourism Recommendation System
+
+A tourism platform developed using:
+
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- Express.js
+- MySQL
+- Gemini AI
+
+Features:
+
+- User Registration
+- User Login
+- AI Itinerary Generator
+- Weather Information
+- Saved Trips
+- Hotel Recommendations
+
+Project Type:
+Minor Project (AIML)
+
+Developer:
+Sunny Raj
